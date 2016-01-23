@@ -15,3 +15,5 @@
 [Computer Vision!](http://opencv.org/)
 
 [Speech Recognition - Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorialconcepts)
+
+[PocketSphinx](https://github.com/cmusphinx/pocketsphinx)
