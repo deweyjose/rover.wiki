@@ -1,3 +1,17 @@
 [Make SSH access not terrible on the RPi](https://www.andreagrandi.it/2014/09/02/how-to-configure-edimax-ew-7811un-wifi-dongle-on-raspbian/)
 
 [Reconfigure UART for use with motor controller](https://sites.google.com/site/semilleroadt/raspberry-pi-tutorials/gpio)
+
+[Flask](http://flask.pocoo.org/)
+
+[Komodo](http://komodoide.com/)
+
+[Raspberry Pi](https://www.raspberrypi.org/)
+
+[Raspberry Pi Documentation](https://www.raspberrypi.org/documentation/)
+
+[Wiring Pi](http://www.wiringpi.com)
+
+[Computer Vision!](http://opencv.org/)
+
+[Speech Recognition - Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorialconcepts)
