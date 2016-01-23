@@ -1,6 +1,6 @@
-A simple project to see if I could get a rover to autonoumously rover about the kitchen without bumping into anything (much)...
+This is a simple project to see if I could get a rover to autonomously rover about the kitchen without doing too much damage.
 
-Parts
+# Parts
 
 Raspberry Pi Model B
 https://www.raspberrypi.org/products/model-b/
