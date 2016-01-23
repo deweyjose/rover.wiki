@@ -36,19 +36,20 @@ https://www.servocity.com/html/6-32_nylock_nuts_pack__632142_.html
 8 Aluminum Hub Spacer (1/8 in. thick)
 https://www.servocity.com/html/hub_spacers.html#.Vo8TrZMrJp8
 
-Code:
+# Code:
 
-This project uses the WiringPi GPIO interface library for the Raspberry Pi. Instructions on how to download and install the library on the RPi can be found here http://wiringpi.com/download-and-install/.
+Initially I started this project using the WiringPi GPIO interface library for the Raspberry Pi. Instructions on how to download and install the library on the RPi can be found here http://wiringpi.com/download-and-install/.
 
-I found it pretty painful coding on the RPi itself. Currently I'm using a remote development setup using Netbeans. This tutorial is helpful https://netbeans.org/kb/docs/cnd/remotedev-tutorial.html.
+I found it pretty painful coding on the RPi itself. So I started using a remote development setup using Netbeans. This tutorial is helpful https://netbeans.org/kb/docs/cnd/remotedev-tutorial.html.
 
-After having quite a bit of difficulty with wiringPi I fell back to Python and the libraries published by Ion Motion themselves.
-The most convenient IDE I've found so far is Komodo. It's remote debugging setup has been the most straight forward. It's a commercial product with a 21-day fully featured license. We'll see if I pay up...
+wiringPi was fun but I fell back to Python and the libraries published by the manufacturer of the motor controller (Ion Motion).
+
+The most convenient IDE I've found so far is Komodo while working with Python. It's remote debugging setup has been the most straight forward. It's a commercial product with a 21-day fully featured license. We'll see if I pay up...
 
 You need to run this on the RPi:
 pip install komodo-python-dbgp
 
-Useful Links:
+# Useful Links:
 
 Make SSH access not terrible on the RPi
 https://www.andreagrandi.it/2014/09/02/how-to-configure-edimax-ew-7811un-wifi-dongle-on-raspbian/
