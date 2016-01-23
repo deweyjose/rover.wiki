@@ -1,30 +1,12 @@
-### Raspberry Pi Model B 
-https://www.raspberrypi.org/products/model-b/
-
-### Ultrasonic Range Finder (part of a sunfounder sensor kit)
-
-### RoboClaw 2/7A Motor Controller 
-https://www.pololu.com/product/2399
-
-### Whippersnapper Runt Rover Kit 
-https://www.servocity.com/html/whippersnapper_runt_rovertm__6.html#.Vo8R_pMrJp8
-
-### RAVPower Portable Charger 6700mAh External Battery Pack (2.4A Output, 2A Input, iSmart Technology) - Blue
-
-### Griffin Technology GC17097 USB Mini-Cable Kit
-
-### 8AA Amazon Basic rechargable batteries EBL 8 Bay AA, AAA, Ni-MH, Ni-Cd Rechargeable Battery Charger
-
-### 8 Cell Flat Battery Tray 4 Cell Flat Battery Tray ABS Mount for Runt Rovers https://www.servocity.com/html/8_cell_battery_trays.html#.Vo8SIJMrJp8
-
-### Mount for 2x5A Roboclaw Controller 
-https://www.servocity.com/html/roboclaw_controller_mounts.html#.Vo8TNZMrJp8
-
-### 8 .3125 in L x 6-32 Zinc-Plated Alloy Steel Socket Head Cap Screw (25 pk) 
-https://www.servocity.com/html/6-32_socket_head_machine_screw.html
-
-### 6-32 Nylock Nuts (25 pack) 
-https://www.servocity.com/html/6-32_nylock_nuts_pack__632142_.html
-
-### 8 Aluminum Hub Spacer (1/8 in. thick) 
-https://www.servocity.com/html/hub_spacers.html#.Vo8TrZMrJp8
+1. [Raspberry Pi Model B](https://www.raspberrypi.org/products/model-b/)
+2. [Ultrasonic Range Finder ](http://www.amazon.com/SunFounder-Ultrasonic-Distance-Mega2560-Duemilanove/dp/B00E0NXTJW)
+3. [RoboClaw 2/7A Motor Controller](https://www.pololu.com/product/2399)
+4. [Whippersnapper Runt Rover Kit](https://www.servocity.com/html/whippersnapper_runt_rovertm__6.html#.Vo8R_pMrJp8)
+5. RAVPower Portable Charger 6700mAh External Battery Pack (2.4A Output, 2A Input, iSmart Technology) - Blue (amazon)
+6. Griffin Technology GC17097 USB Mini-Cable Kit (amazon)
+7. 8AA Amazon Basic rechargable batteries EBL 8 Bay AA, AAA, Ni-MH, Ni-Cd Rechargeable Battery Charger (amazon)
+8. [8 Cell Flat Battery Tray 4 Cell Flat Battery Tray ABS Mount for Runt Rovers](https://www.servocity.com/html/8_cell_battery_trays.html#.Vo8SIJMrJp8)
+9. [Mount for 2x5A Roboclaw Controller ](https://www.servocity.com/html/roboclaw_controller_mounts.html#.Vo8TNZMrJp8)
+10. [8 .3125 in L x 6-32 Zinc-Plated Alloy Steel Socket Head Cap Screw (25 pk)  ](https://www.servocity.com/html/6-32_socket_head_machine_screw.html)
+11. [6-32 Nylock Nuts (25 pack) ](https://www.servocity.com/html/6-32_nylock_nuts_pack__632142_.html)
+12. [Breadboard from a Sunfounder starter kit](http://www.amazon.com/SunFounder-Extension-Breadboard-Resistors-Raspberry/dp/B00IEY3V28)
