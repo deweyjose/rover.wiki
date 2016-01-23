@@ -17,3 +17,10 @@
 [Speech Recognition - Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorialconcepts)
 
 [PocketSphinx](https://github.com/cmusphinx/pocketsphinx)
+
+
+Where I've actually purchased stuff:
+
+[Servocity](https://www.servocity.com/index.html)
+[Polulu](https://www.pololu.com/)
+[Amazon](https://www.amazon.com)
