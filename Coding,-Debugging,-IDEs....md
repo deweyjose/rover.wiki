@@ -2,7 +2,7 @@ Initially I started this project using the [WiringPi GPIO interface library ](ht
 
 I found it pretty painful coding on the RPi itself. So I started using a remote development setup using Netbeans. This tutorial is helpful https://netbeans.org/kb/docs/cnd/remotedev-tutorial.html.
 
-wiringPi was fun but I fell back to Python and the libraries published by the [Ion Motion](http://www.ionmc.com/downloads), the manufacturer of the motor controller.
+wiringPi was fun but I fell back to Python and the libraries published by the [Ion Motion](http://www.ionmc.com/downloads), the manufacturer of the motor controller. You'll need to make sure that the GPIO python modules are installed - they should be by default. Documentation for this library is a google exercise :|.
 
 The most convenient IDE I've found so far is [Komodo](http://komodoide.com/) while working with Python. It's remote debugging setup has been the most straight forward. It's a commercial product with a 21-day fully featured license. We'll see if I pay up...
 
