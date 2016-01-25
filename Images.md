@@ -1,4 +1,3 @@
-[Entire Gallery](http://imgur.com/a/Rz7nv)
+[Parts and initial setup](http://imgur.com/a/s09uV)
 
-# Setup
-![Parts](http://imgur.com/Ycugr71)
+[Crash Avoidance - Range Finder](http://imgur.com/a/JnyFA)
