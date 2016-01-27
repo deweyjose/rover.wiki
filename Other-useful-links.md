@@ -2,9 +2,9 @@
 
 [Reconfigure UART for use with motor controller](https://sites.google.com/site/semilleroadt/raspberry-pi-tutorials/gpio)
 
-[Flask](http://flask.pocoo.org/)
+[Flask - Web Framework](http://flask.pocoo.org/)
 
-[Celery](http://docs.celeryproject.org/en/master/index.html)
+[Celery - Distributed Task Queue](http://docs.celeryproject.org/en/master/index.html)
 
 [Komodo](http://komodoide.com/)
 
