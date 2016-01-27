@@ -4,6 +4,8 @@
 
 [Flask](http://flask.pocoo.org/)
 
+[Celery](http://docs.celeryproject.org/en/master/index.html)
+
 [Komodo](http://komodoide.com/)
 
 [Raspberry Pi](https://www.raspberrypi.org/)
