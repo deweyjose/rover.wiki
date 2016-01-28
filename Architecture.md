@@ -7,3 +7,4 @@ The Raspberry Pi GPIO pins are used for communication with the Ion Motion motor 
 * Python control module
 * Flask web services
 * Redis
+* C distance monitor
